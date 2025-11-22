@@ -1,4 +1,4 @@
--- PayrollDB Full SQL Schema and Sample Data
+
 
 -- SESSION 1: Create Database and Employees Table
 DROP DATABASE IF EXISTS PayrollDB;
